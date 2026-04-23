@@ -1,0 +1,52 @@
+{
+  "skill_name": "account-manager",
+  "evals": [
+    {
+      "id": "case-001-encrypt-decrypt",
+      "name": "账号配置加密解密",
+      "prompt": "测试 encrypt-key.py 对 access_key 的加密和解密流程",
+      "expected": {
+        "encrypt_success": true,
+        "decrypt_success": true,
+        "plaintext_matches": true
+      },
+      "checklist": [
+        "加密后的密文格式正确（ENC[AES256_GCM,...]）",
+        "解密后的明文与原始值一致",
+        "密钥从环境变量 DRAMACORE_ENCRYPTION_KEY 读取",
+        "密钥不足 32 字节时右补零"
+      ]
+    },
+    {
+      "id": "case-002-quota-monitor",
+      "name": "额度监控与自动切换",
+      "prompt": "模拟额度耗尽场景，测试自动切换到备用账号",
+      "expected": {
+        "quota_checked": true,
+        "switch_triggered": true,
+        "alert_sent": true
+      },
+      "checklist": [
+        "额度检查逻辑正确（quota_used >= quota_limit）",
+        "自动切换到同平台次优先级账号",
+        "预警通知已发送给管理员",
+        "所有账号额度耗尽时返回正确错误码"
+      ]
+    },
+    {
+      "id": "case-003-traceability",
+      "name": "创作链路溯源",
+      "prompt": "测试从结果链接追溯到完整创作链路",
+      "expected": {
+        "trace_chain_complete": true,
+        "all_entity_ids_present": true
+      },
+      "checklist": [
+        "结果链接 → MediaGenerationJob 关联正确",
+        "MediaGenerationJob → GenerationPrompt 关联正确",
+        "GenerationPrompt → ShotPlan → SceneScript → EpisodeOutline 链路完整",
+        "CharacterProfile / WorldSetting 引用正确"
+      ]
+    }
+  ]
+}

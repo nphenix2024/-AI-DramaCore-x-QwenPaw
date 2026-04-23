@@ -1,0 +1,4 @@
+version: 1
+display_name: Video Assembler
+short_description: 使用 ffmpeg 将字幕烧录到视频帧中，输出带字幕的最终成片
+default_prompt: 帮我把字幕烧录到视频里生成最终成片。

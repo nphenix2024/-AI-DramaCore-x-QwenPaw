@@ -1,0 +1,57 @@
+{
+  "skill_name": "wan27-adapter",
+  "evals": [
+    {
+      "id": "case-001-historical-event",
+      "name": "Wan 2.7 历史事件视频生成（i2v）",
+      "prompt": "将鸦片战争虎门销烟分镜提交到 Wan 2.7 生成视频，使用首帧参考图",
+      "expected": {
+        "provider_selected": true,
+        "mode": "i2v",
+        "api_params_valid": true,
+        "results_downloaded": true
+      },
+      "checklist": [
+        "提供商选择逻辑正确（额度优先）",
+        "生成模式为 i2v（有首帧参考图）",
+        "API 参数包含 prompt、image、resolution、duration、ratio",
+        "参考图尺寸符合提供商要求",
+        "结果已在 24 小时内下载到本地"
+      ]
+    },
+    {
+      "id": "case-002-biographical-event",
+      "name": "Wan 2.7 人物事件视频生成（r2v）",
+      "prompt": "将袁隆平人物短剧分镜提交到 Wan 2.7 生成视频，使用角色参考图绑定",
+      "expected": {
+        "provider_selected": true,
+        "mode": "r2v",
+        "api_params_valid": true,
+        "results_downloaded": true
+      },
+      "checklist": [
+        "生成模式为 r2v（角色绑定）",
+        "reference_images 包含角色参考图",
+        "多年龄段角色通过不同参考图区分",
+        "额度监控正常，未超出限制"
+      ]
+    },
+    {
+      "id": "case-003-science-scenario",
+      "name": "Wan 2.7 科学科普视频生成（t2v）",
+      "prompt": "将黑洞科普分镜提交到 Wan 2.7 生成视频，无参考图",
+      "expected": {
+        "provider_selected": true,
+        "mode": "t2v",
+        "api_params_valid": true,
+        "results_downloaded": true
+      },
+      "checklist": [
+        "生成模式为 t2v（无参考图）",
+        "prompt 包含科普场景描述",
+        "负面提示词已设置",
+        "同步/异步调用模式处理正确"
+      ]
+    }
+  ]
+}

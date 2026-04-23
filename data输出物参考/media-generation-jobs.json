@@ -1,0 +1,26 @@
+[
+  {
+    "shot_id": "1-1-1",
+    "session_id": "2d779cb1-2c3d-43b0-b69e-6beb62d2110d",
+    "project_uuid": "75f8ed4036144139b06f793f6f3c99d1",
+    "project_url": "https://www.liblib.tv/canvas?projectId=75f8ed4036144139b06f793f6f3c99d1",
+    "status": "unknown",
+    "duration": 3
+  },
+  {
+    "shot_id": "1-2-1",
+    "session_id": "2d779cb1-2c3d-43b0-b69e-6beb62d2110d",
+    "project_uuid": "75f8ed4036144139b06f793f6f3c99d1",
+    "project_url": "https://www.liblib.tv/canvas?projectId=75f8ed4036144139b06f793f6f3c99d1",
+    "status": "unknown",
+    "duration": 4
+  },
+  {
+    "shot_id": "1-3-1",
+    "session_id": "2d779cb1-2c3d-43b0-b69e-6beb62d2110d",
+    "project_uuid": "75f8ed4036144139b06f793f6f3c99d1",
+    "project_url": "https://www.liblib.tv/canvas?projectId=75f8ed4036144139b06f793f6f3c99d1",
+    "status": "unknown",
+    "duration": 3
+  }
+]

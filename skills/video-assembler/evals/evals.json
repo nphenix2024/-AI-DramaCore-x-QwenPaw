@@ -1,0 +1,56 @@
+{
+  "skill_name": "video-assembler",
+  "evals": [
+    {
+      "id": "case-001-historical-event",
+      "name": "历史事件视频字幕烧录",
+      "prompt": "将鸦片战争视频片段和 SRT 字幕合并为最终成片",
+      "expected": {
+        "ffmpeg_success": true,
+        "subtitle_readable": true,
+        "resolution_preserved": true,
+        "log_complete": true
+      },
+      "checklist": [
+        "ffmpeg 命令执行成功（返回码 0）",
+        "字幕清晰可读，无乱码",
+        "输出视频分辨率与原始视频一致",
+        "字幕位置不遮挡关键画面",
+        "处理日志完整记录"
+      ]
+    },
+    {
+      "id": "case-002-biographical-event",
+      "name": "人物事件视频字幕烧录（温情风格）",
+      "prompt": "将袁隆平人物短剧视频和 SRT 字幕合并，使用暖色字幕样式",
+      "expected": {
+        "ffmpeg_success": true,
+        "subtitle_readable": true,
+        "style_applied": true,
+        "resolution_preserved": true
+      },
+      "checklist": [
+        "字幕样式（暖色、字体）正确应用",
+        "字幕与人物面部不重叠",
+        "SRT 编码为 UTF-8",
+        "输出视频可正常播放"
+      ]
+    },
+    {
+      "id": "case-003-science-scenario",
+      "name": "科普视频字幕烧录（术语高亮）",
+      "prompt": "将黑洞科普视频和 SRT 字幕合并，确保术语字幕显示时长足够",
+      "expected": {
+        "ffmpeg_success": true,
+        "subtitle_readable": true,
+        "resolution_preserved": true
+      },
+      "checklist": [
+        "字幕不遮挡科普图示",
+        "术语字幕清晰可读",
+        "ffmpeg 日志记录完整",
+        "最终成片可直接播放"
+      ]
+    }
+  ]
+}

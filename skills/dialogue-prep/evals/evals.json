@@ -1,0 +1,57 @@
+{
+  "skill_name": "dialogue-prep",
+  "evals": [
+    {
+      "id": "case-001-historical-event",
+      "name": "历史事件字幕生成",
+      "prompt": "为鸦片战争短剧提取台词并生成 SRT 字幕文件，要求庄重严肃的风格",
+      "expected": {
+        "dialogue_segments_count": ">= 2",
+        "srt_parsable": true,
+        "timestamp_deviation": "<= 3",
+        "utf8_encoded": true
+      },
+      "checklist": [
+        "台词与角色匹配正确",
+        "SRT 时间戳与 ShotPlan 预估时长对齐",
+        "时间戳偏差 <= 3 秒（理想）或 <= 10%（容忍）",
+        "SRT 文件使用 UTF-8 编码",
+        "字幕样式与 config.yaml 配置一致"
+      ]
+    },
+    {
+      "id": "case-002-biographical-event",
+      "name": "人物事件字幕生成",
+      "prompt": "为袁隆平院士人物短剧提取台词并生成 SRT 字幕，要求温情治愈的风格",
+      "expected": {
+        "dialogue_segments_count": ">= 3",
+        "srt_parsable": true,
+        "timestamp_deviation": "<= 3",
+        "utf8_encoded": true
+      },
+      "checklist": [
+        "台词与角色匹配正确",
+        "情感标注准确",
+        "SRT 时间戳精度正确",
+        "字幕位置不遮挡人物面部"
+      ]
+    },
+    {
+      "id": "case-003-science-scenario",
+      "name": "科学科普字幕生成",
+      "prompt": "为黑洞科普短剧提取台词并生成 SRT 字幕，要求清晰易读的风格",
+      "expected": {
+        "dialogue_segments_count": ">= 2",
+        "srt_parsable": true,
+        "timestamp_deviation": "<= 3",
+        "utf8_encoded": true
+      },
+      "checklist": [
+        "科普术语字幕显示时长足够（术语需更长阅读时间）",
+        "SRT 时间戳与 ShotPlan 对齐",
+        "字幕不遮挡科普图示",
+        "每行字数 <= 12 字"
+      ]
+    }
+  ]
+}

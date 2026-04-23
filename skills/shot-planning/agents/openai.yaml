@@ -1,0 +1,4 @@
+version: 1
+display_name: Shot Planning
+short_description: 分镜拆解与镜头规划，从文字剧本生成 ShotPlan[]
+default_prompt: 帮我把这个剧本拆解成分镜。

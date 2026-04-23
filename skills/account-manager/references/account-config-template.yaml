@@ -1,0 +1,51 @@
+# AI-DramaCore 统一账号配置模板
+# 实际存储为 config/accounts.json（access_key 加密）
+
+platforms:
+  - platform: libtv
+    name: "LibTV / LiblibAI"
+    access_key_encrypted: "ENC[AES256_GCM,...]"
+    priority: 1
+    quota_limit: 1000
+    quota_used: 0
+    quota_unit: "credits"
+    status: active
+    config:
+      base_url: "https://im.liblib.tv"
+      project_uuid: ""
+
+  - platform: wan27
+    provider: segmind
+    name: "Wan 2.7 @ Segmind"
+    access_key_encrypted: "ENC[AES256_GCM,...]"
+    priority: 1
+    quota_limit: 500
+    quota_used: 0
+    quota_unit: "USD"
+    status: active
+    config:
+      base_url: "https://api.segmind.com"
+
+  - platform: wan27
+    provider: fal
+    name: "Wan 2.7 @ fal.ai"
+    access_key_encrypted: "ENC[AES256_GCM,...]"
+    priority: 2
+    quota_limit: 300
+    quota_used: 0
+    quota_unit: "USD"
+    status: active
+    config:
+      base_url: "https://queue.fal.run"
+
+  - platform: wan27
+    provider: together
+    name: "Wan 2.7 @ Together AI"
+    access_key_encrypted: "ENC[AES256_GCM,...]"
+    priority: 3
+    quota_limit: 200
+    quota_used: 0
+    quota_unit: "USD"
+    status: active
+    config:
+      base_url: "https://api.together.xyz"

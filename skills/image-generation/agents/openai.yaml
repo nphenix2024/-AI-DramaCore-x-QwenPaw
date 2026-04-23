@@ -1,0 +1,4 @@
+version: 1
+display_name: Image Generation
+short_description: 为分镜任务生成参考图片和关键帧，确保角色视觉一致性
+default_prompt: 帮这个分镜生成参考图片。

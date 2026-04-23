@@ -1,0 +1,68 @@
+{
+  "skill_name": "shot-planning",
+  "evals": [
+    {
+      "id": "case-001-historical-event",
+      "name": "历史事件分镜拆解",
+      "prompt": "把鸦片战争历史短剧的剧本拆解成分镜，要求还原历史场景的庄重感和史诗感",
+      "expected": {
+        "coverage_rate": "= 1.0",
+        "max_shot_duration": "<= 15",
+        "continuity_notes_count": ">= 1",
+        "shot_size_variation": true,
+        "camera_movement_logic": true
+      },
+      "checklist": [
+        "分镜覆盖率 = 100%",
+        "单镜头时长 <= 15 秒",
+        "跨集连续性标记正确",
+        "相邻镜头景别有变化",
+        "运动向量逻辑连贯",
+        "历史场景的景别以全景和中景为主",
+        "庄重感通过静态镜头和缓慢运动体现"
+      ]
+    },
+    {
+      "id": "case-002-biographical-event",
+      "name": "人物事件分镜拆解",
+      "prompt": "把袁隆平院士人物短剧的剧本拆解成分镜，要求体现人物成长历程的情感变化",
+      "expected": {
+        "coverage_rate": "= 1.0",
+        "max_shot_duration": "<= 15",
+        "continuity_notes_count": ">= 1",
+        "shot_size_variation": true,
+        "camera_movement_logic": true
+      },
+      "checklist": [
+        "分镜覆盖率 = 100%",
+        "单镜头时长 <= 15 秒",
+        "跨集连续性标记正确",
+        "相邻镜头景别有变化",
+        "运动向量逻辑连贯",
+        "人物特写用于情感高潮",
+        "成长节点用全景→中景→特写递进"
+      ]
+    },
+    {
+      "id": "case-003-science-scenario",
+      "name": "科学场景分镜拆解",
+      "prompt": "把黑洞科普短剧的剧本拆解成分镜，要求把抽象概念可视化",
+      "expected": {
+        "coverage_rate": "= 1.0",
+        "max_shot_duration": "<= 15",
+        "continuity_notes_count": ">= 1",
+        "shot_size_variation": true,
+        "camera_movement_logic": true
+      },
+      "checklist": [
+        "分镜覆盖率 = 100%",
+        "单镜头时长 <= 15 秒",
+        "跨集连续性标记正确",
+        "相邻镜头景别有变化",
+        "运动向量逻辑连贯",
+        "抽象概念使用大特写或特效镜头",
+        "科普场景使用稳定构图和清晰景别"
+      ]
+    }
+  ]
+}

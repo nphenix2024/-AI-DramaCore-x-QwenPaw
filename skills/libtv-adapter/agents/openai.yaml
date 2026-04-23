@@ -1,0 +1,4 @@
+version: 1
+display_name: LibTV Adapter
+short_description: 将 AI-DramaCore 创作产出提交到 LibTV 平台生成视频，支持上传参考图、轮询进度、下载结果
+default_prompt: 帮我把这个分镜提交到 LibTV 生成视频。

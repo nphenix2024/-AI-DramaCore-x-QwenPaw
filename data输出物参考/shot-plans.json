@@ -1,0 +1,130 @@
+{
+  "project_id": "lu-bu-hulaoguan",
+  "status": "draft",
+  "version": 1,
+  "total_duration_seconds": 10,
+  "shots": [
+    {
+      "shot_number": "1-1-1",
+      "scene_number": "S01",
+      "shot_type": "运动镜头",
+      "shot_size": "远景→全景",
+      "camera_movement": "推",
+      "orientation": "9:16",
+      "character_positions": [
+        {
+          "char_id": "lu-bu",
+          "position": "画面中心偏下",
+          "action": "勒马伫立，目视前方",
+          "facing": "正面"
+        }
+      ],
+      "action_description": "吕布骑赤兔马伫立于虎牢关前。赤兔马四蹄稳稳踏在黄土上，马头微抬。吕布身披兽面吞头连环铠，头戴紫金冠，手持方天画戟斜指苍穹。身后万马千军陈列，旌旗如林。镜头从远景缓缓推进至全景，夕阳金红色光芒笼罩战场。",
+      "emotional_tone": "肃穆、威严、蓄势待发",
+      "dialogue_snippet": "据虎牢，战三英，戏中多少英雄事",
+      "estimated_duration_seconds": 3,
+      "visual_elements": {
+        "foreground": "吕布骑赤兔马",
+        "midground": "方天画戟、披风",
+        "background": "虎牢关城楼、旌旗、万马千军",
+        "lighting": "夕阳侧光，金红色主调",
+        "atmosphere": "肃杀、壮烈"
+      },
+      "continuity_notes": [],
+      "platform": "libtv",
+      "reference_image_required": true
+    },
+    {
+      "shot_number": "1-2-1",
+      "scene_number": "S02",
+      "shot_type": "运动镜头",
+      "shot_size": "中景→全景",
+      "camera_movement": "跟拍",
+      "orientation": "9:16",
+      "character_positions": [
+        {
+          "char_id": "lu-bu",
+          "position": "画面中心",
+          "action": "策马冲锋，画戟横扫",
+          "facing": "侧面/正面"
+        }
+      ],
+      "action_description": "吕布双腿一夹马腹，赤兔马长嘶一声疾驰而出。马蹄扬起尘土如龙。吕布手持方天画戟虎虎生风，横扫敌阵，敌军士兵人仰马翻。刀光剑影，尘土飞扬，吕布如入无人之境。快节奏剪辑展现战斗激烈。",
+      "emotional_tone": "热血、激烈、势不可挡",
+      "dialogue_snippet": "画戟扫沙场",
+      "estimated_duration_seconds": 4,
+      "visual_elements": {
+        "foreground": "赤兔马蹄飞扬",
+        "midground": "吕布持画戟冲锋",
+        "background": "敌军溃败，尘土飞扬",
+        "lighting": "夕阳逆光，尘土金黄",
+        "atmosphere": "激烈、震撼"
+      },
+      "continuity_notes": [
+        "吕布盔甲与镜头1保持一致",
+        "赤兔马鬃毛飘逸，连续性",
+        "方天画戟红缨随风"
+      ],
+      "platform": "libtv",
+      "reference_image_required": true
+    },
+    {
+      "shot_number": "1-3-1",
+      "scene_number": "S03",
+      "shot_type": "静态镜头",
+      "shot_size": "中景→近景→特写",
+      "camera_movement": "推",
+      "orientation": "9:16",
+      "character_positions": [
+        {
+          "char_id": "lu-bu",
+          "position": "画面中心",
+          "action": "勒马回缰，回首傲视",
+          "facing": "侧面回眸"
+        }
+      ],
+      "action_description": "吕布勒住缰绳，赤兔马前蹄悬空长嘶而立。吕布将方天画戟横于马背，缓缓回首，目光如电扫视溃败的敌军。战场上尸横遍野，联军士兵丢盔弃甲。夕阳余晖为吕布镀上一层金边，披风猎猎，霸气尽显。镜头缓缓推至吕布特写，定格睥睨天下的眼神。",
+      "emotional_tone": "壮烈、霸气、傲视群雄",
+      "dialogue_snippet": "无双立万事",
+      "estimated_duration_seconds": 3,
+      "visual_elements": {
+        "foreground": "赤兔马前蹄悬空",
+        "midground": "吕布侧脸特写",
+        "background": "溃败的敌军战场",
+        "lighting": "夕阳逆光，金边轮廓",
+        "atmosphere": "霸气、壮烈"
+      },
+      "continuity_notes": [
+        "吕布盔甲与镜头1、2保持一致",
+        "方天画戟位置从斜指苍穹变为横于马背",
+        "赤兔马颜色连续性"
+      ],
+      "platform": "libtv",
+      "reference_image_required": true
+    }
+  ],
+  "platform_assignments": {
+    "image_generation": "wan27",
+    "video_generation": "libtv"
+  },
+  "subtitle_config": {
+    "full_text": "据虎牢，战三英，戏中多少英雄事；画戟扫沙场，无双立万事。",
+    "segments": [
+      {
+        "text": "据虎牢，战三英，戏中多少英雄事",
+        "start_time": "00:00:00,000",
+        "end_time": "00:00:03,000"
+      },
+      {
+        "text": "画戟扫沙场",
+        "start_time": "00:00:03,500",
+        "end_time": "00:00:07,000"
+      },
+      {
+        "text": "无双立万事",
+        "start_time": "00:00:07,500",
+        "end_time": "00:00:10,000"
+      }
+    ]
+  }
+}

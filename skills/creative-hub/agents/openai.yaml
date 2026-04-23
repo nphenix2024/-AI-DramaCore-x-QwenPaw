@@ -1,0 +1,4 @@
+version: 1
+display_name: Creative Hub
+short_description: 短剧创作中枢，负责从自然语言需求到人工确认文字剧本的完整创作链路
+default_prompt: 帮我创作一个短剧，从需求解析开始。

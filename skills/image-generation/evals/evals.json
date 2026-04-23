@@ -1,0 +1,56 @@
+{
+  "skill_name": "image-generation",
+  "evals": [
+    {
+      "id": "case-001-historical-event",
+      "name": "历史事件参考图生成",
+      "prompt": "为鸦片战争虎门销烟场景生成参考图片，包含林则徐角色和销烟池场景",
+      "expected": {
+        "image_count": ">= 2",
+        "character_consistency": true,
+        "scene_style_match": true,
+        "composition_match": true
+      },
+      "checklist": [
+        "同一角色在不同镜头中视觉一致",
+        "场景风格符合历史时代背景",
+        "构图与 ShotPlan.shot_size 匹配",
+        "图片保存路径规范"
+      ]
+    },
+    {
+      "id": "case-002-biographical-event",
+      "name": "人物传记参考图生成",
+      "prompt": "为袁隆平院士不同年龄段生成参考图片，保持角色一致性",
+      "expected": {
+        "image_count": ">= 3",
+        "character_consistency": true,
+        "age_progression_clear": true,
+        "scene_style_match": true
+      },
+      "checklist": [
+        "角色外貌特征保持一致",
+        "年龄变化通过服装和发型体现",
+        "场景风格符合时代背景",
+        "构图与分镜描述匹配"
+      ]
+    },
+    {
+      "id": "case-003-science-scenario",
+      "name": "科学科普参考图生成",
+      "prompt": "为黑洞科普场景生成可视化参考图片，把抽象概念具象化",
+      "expected": {
+        "image_count": ">= 2",
+        "scene_style_match": true,
+        "composition_match": true,
+        "concept_visualization_clear": true
+      },
+      "checklist": [
+        "科学概念可视化准确",
+        "构图与 ShotPlan 匹配",
+        "风格适合科普教育",
+        "图片分辨率符合平台要求"
+      ]
+    }
+  ]
+}

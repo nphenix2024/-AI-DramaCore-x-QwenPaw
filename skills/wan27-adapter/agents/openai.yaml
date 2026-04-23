@@ -1,0 +1,4 @@
+version: 1
+display_name: Wan 2.7 Adapter
+short_description: 将 AI-DramaCore 创作产出提交到 Wan 2.7 平台生成视频，支持 t2v/i2v/r2v/videoedit 四种模式和多提供商切换
+default_prompt: 帮我把这个分镜提交到 Wan 2.7 生成视频。

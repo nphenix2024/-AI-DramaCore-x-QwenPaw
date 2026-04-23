@@ -1,0 +1,55 @@
+{
+  "skill_name": "libtv-adapter",
+  "evals": [
+    {
+      "id": "case-001-historical-event",
+      "name": "LibTV 历史事件视频生成",
+      "prompt": "将鸦片战争虎门销烟分镜提交到 LibTV 生成视频",
+      "expected": {
+        "message_assembled": true,
+        "images_uploaded": true,
+        "session_created": true,
+        "results_downloaded": true
+      },
+      "checklist": [
+        "消息包含场景、镜头、角色、情感、台词",
+        "参考图已上传到 OSS 并嵌入消息",
+        "轮询策略正确（8秒间隔，3分钟超时）",
+        "结果已下载到本地",
+        "MediaGenerationJob 已创建并更新状态"
+      ]
+    },
+    {
+      "id": "case-002-biographical-event",
+      "name": "LibTV 人物事件视频生成",
+      "prompt": "将袁隆平人物短剧分镜提交到 LibTV 生成视频，包含多年龄段角色",
+      "expected": {
+        "message_assembled": true,
+        "character_consistency": true,
+        "session_created": true,
+        "results_downloaded": true
+      },
+      "checklist": [
+        "多年龄段角色描述准确",
+        "角色视觉一致性通过参考图保持",
+        "消息未自行扩写或润色",
+        "projectUrl 正确返回"
+      ]
+    },
+    {
+      "id": "case-003-science-scenario",
+      "name": "LibTV 科学科普视频生成",
+      "prompt": "将黑洞科普分镜提交到 LibTV 生成视频",
+      "expected": {
+        "message_assembled": true,
+        "session_created": true,
+        "results_downloaded": true
+      },
+      "checklist": [
+        "科普场景描述准确",
+        "参考图（如有）已上传",
+        "生成结果包含视频 URL 和 projectUrl"
+      ]
+    }
+  ]
+}

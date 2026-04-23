@@ -1,0 +1,4 @@
+version: 1
+display_name: Dialogue Prep
+short_description: 台词提取与字幕生成，从剧本生成 SRT 字幕文件和镜头级台词片段
+default_prompt: 帮这个剧本提取台词并生成字幕文件。

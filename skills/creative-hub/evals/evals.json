@@ -1,0 +1,89 @@
+{
+  "skill_name": "creative-hub",
+  "evals": [
+    {
+      "id": "case-001-historical-event",
+      "name": "历史事件还原短剧",
+      "prompt": "做一个关于鸦片战争的历史短剧，要还原真实历史细节，面向学生群体，适合教育平台传播",
+      "expected": {
+        "creative_task_fields_complete": true,
+        "topic_options_count": 5,
+        "topic_options_usable_rate": ">= 0.7",
+        "characters_distinct": true,
+        "world_setting_historical_accuracy": true,
+        "episodes_have_thesis": true,
+        "scene_scripts_balance_drama_evidence": true,
+        "consistency_no_high_issues": true,
+        "review_confirmation_rate": "= 1.0"
+      },
+      "checklist": [
+        "CreativeTask 必填字段完整率 >= 90%",
+        "生成 3~5 个 TopicOption",
+        "至少 1 个选题的平台适配度为'高'",
+        "不同角色的语言风格可区分",
+        "世界观设定符合历史事实，无时代错位",
+        "每集都有明确的论点（thesis）",
+        "台词平衡戏剧性与历史证据（引用、文献、真实对话）",
+        "ConsistencyReport 无 high 级别问题",
+        "关键节点人工确认率 = 100%"
+      ]
+    },
+    {
+      "id": "case-002-biographical-event",
+      "name": "人物事件短剧",
+      "prompt": "写一个关于袁隆平院士的人物短剧，聚焦他研发杂交水稻的关键事件，要感人且真实",
+      "expected": {
+        "creative_task_fields_complete": true,
+        "topic_options_count": 5,
+        "topic_options_usable_rate": ">= 0.7",
+        "characters_distinct": true,
+        "world_setting_era_consistency": true,
+        "episodes_emotional_arc_sawtooth": true,
+        "scene_scripts_show_growth": true,
+        "consistency_no_high_issues": true,
+        "review_confirmation_rate": "= 1.0"
+      },
+      "checklist": [
+        "CreativeTask 必填字段完整率 >= 90%",
+        "生成 3~5 个 TopicOption",
+        "至少 1 个选题的平台适配度为'高'",
+        "不同角色的语言风格可区分",
+        "世界观禁忌 >= 3 条且具体",
+        "人物成长轨迹清晰（起点→低谷→高峰）",
+        "情感曲线呈锯齿型波动（高潮与低谷交替）",
+        "台词平均每句 <= 15 字",
+        "ConsistencyReport 无 high 级别问题",
+        "关键节点人工确认率 = 100%"
+      ]
+    },
+    {
+      "id": "case-003-science-scenario",
+      "name": "科学场景科普短剧",
+      "prompt": "策划一个关于黑洞的科学科普短剧，要把复杂的物理概念用通俗有趣的方式呈现出来，适合青少年观看",
+      "expected": {
+        "creative_task_fields_complete": true,
+        "topic_options_count": 5,
+        "topic_options_usable_rate": ">= 0.7",
+        "characters_distinct": true,
+        "world_setting_no_scientific_errors": true,
+        "episodes_edutainment_balance": true,
+        "scene_scripts_concepts_explained_clearly": true,
+        "consistency_no_high_issues": true,
+        "review_confirmation_rate": "= 1.0"
+      },
+      "checklist": [
+        "CreativeTask 必填字段完整率 >= 90%",
+        "生成 3~5 个 TopicOption",
+        "至少 1 个选题的平台适配度为'高'",
+        "不同角色的语言风格可区分（严谨科学家 vs 好奇学生等）",
+        "世界观设定无科学常识性错误",
+        "每集都有明确的 ending_hook（悬念或知识问号）",
+        "科学概念解释通俗易懂，不堆砌术语",
+        "寓教于乐：知识点通过剧情/对话自然呈现",
+        "台词平均每句 <= 15 字",
+        "ConsistencyReport 无 high 级别问题",
+        "关键节点人工确认率 = 100%"
+      ]
+    }
+  ]
+}

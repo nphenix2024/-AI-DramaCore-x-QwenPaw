@@ -1,0 +1,4 @@
+version: 1
+display_name: Account Manager
+short_description: 多平台账号配置管理、额度监控、创作链路溯源和加密存储服务
+default_prompt: 帮我管理 AI-DramaCore 的平台账号配置。
